@@ -1,0 +1,14 @@
+{
+  "name": "Onchain Comm Hub",
+  "description": "Onchain Comm Hub is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://4c098ff6-fd62-4f51-9b01-20f4049aa461.vercel.app",
+  "properties": {
+    "app": {
+      "name": "Onchain Comm Hub",
+      "description": "Onchain Comm Hub is a Base Mini App built with Zara.",
+      "url": "https://4c098ff6-fd62-4f51-9b01-20f4049aa461.vercel.app",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}

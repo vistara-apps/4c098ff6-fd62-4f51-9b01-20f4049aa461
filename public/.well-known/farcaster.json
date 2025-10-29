@@ -8,9 +8,9 @@
     "version": "next",
     "name": "Onchain Comm Hub",
     "iconUrl": "https://onchaincomm.io/icon.png",
-    "homeUrl": "https://onchaincomm.io",
+    "homeUrl": "https://app-049aa461-skno.vercel.app",
     "splashImageUrl": "https://onchaincomm.io/splash.png",
     "splashBackgroundColor": "#0f1419",
-    "webhookUrl": "https://onchaincomm.io/api/webhook"
+    "webhookUrl": "https://app-049aa461-skno.vercel.app/api/webhook"
   }
 }
